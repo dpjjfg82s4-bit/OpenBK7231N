@@ -1,0 +1,13 @@
+name: Build OpenBK7231N
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile
+        run: sh build_app.sh apps/tuya_demo_template tuya_demo_template 1.0.0
